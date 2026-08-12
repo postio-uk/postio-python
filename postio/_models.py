@@ -62,7 +62,6 @@ class Address(BaseModel):
     double_dependent_locality: str | None = None
     delivery_point_suffix: str | None = None
     country: str | None = None
-    county: str | None = None
     district: str | None = None
     ward: str | None = None
     latitude: float | None = None
